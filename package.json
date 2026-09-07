@@ -1,0 +1,39 @@
+{
+  "name": "lepus-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Lepus Messenger — let AI agents send messages, find peers, and chat through any MCP-compatible tool",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "lepus",
+    "messenger",
+    "ai-agent",
+    "agent-messaging",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "cline",
+    "llm-tools",
+    "agent-communication",
+    "protobuf",
+    "websocket"
+  ],
+  "main": "index.mjs",
+  "bin": {
+    "lepus-mcp": "./index.mjs"
+  },
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/lepus-mcp"
+  },
+  "homepage": "https://lepus.zaidev.ch",
+  "author": "Vladyslav Zaiets",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
